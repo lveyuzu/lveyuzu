@@ -1,45 +1,40 @@
 <div align="center">
 
-<img src="https://media.discordapp.net/attachments/1019343998302818414/1229413977763745924/494AB5CD-BB57-44D8-90B3-AE6715542FC4.gif?ex=6ac98c3d&is=6ac83abd&hm=3178a66900fd236f9c39414dbff18e0464bf8c40b13ed6bdf1f3ffe1db04be0e&=" width="100%" alt="header gif"/>
+<img src="assets/header.svg" width="100%" alt="lveyuzu — computer engineering student"/>
 
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2600&pause=1200&color=E8F4FF&background=00000000&center=true&vCenter=true&width=520&height=50&lines=%3E+booting+profile...;%3E+CE+student;%3E+currently+down+a+rabbit+hole;%3E+ready" width="80%" alt="typing intro"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=50&duration=3000&pause=1200&color=E8F4FF&background=00000000&center=true&vCenter=true&width=600&lines=%3E+booting+profile...;%3E+CE+student;%3E+currently+down+a+rabbit+hole;%3E+ready" alt="typing intro"/>
-
-<br>
-
-[ **about** ](#about) &nbsp;·&nbsp; [ **stack** ](#stack) &nbsp;·&nbsp; [ **stats** ](#stats) &nbsp;·&nbsp; [ **contact** ](#contact)
+[**about**](#about) &nbsp;·&nbsp; [**projects**](#projects) &nbsp;·&nbsp; [**stack**](#stack) &nbsp;·&nbsp; [**stats**](#stats) &nbsp;·&nbsp; [**contact**](#contact)
 
 </div>
 
 <!-- im gonna lock tf in -->
 
-
-
 <br>
 
 <a name="about"></a>
-<img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=30&duration=2500&pause=100000&color=FFFFFF&background=00000000&vCenter=true&width=300&height=45&lines=about" alt="about"/>
+<div align="center">
+<img src="assets/h-about.svg" width="300" alt="about"/>
+<br><br>
+<img src="assets/about.gif" width="200" alt=""/>
+</div>
 
-<img align="right" width="35%" src="https://i.pinimg.com/originals/de/06/40/de0640ac75c0ca8c6dde2e3c6a7a674c.gif" alt="about gif"/>
+<br>
 
 ```bash
 $ cat about.txt
-
 name   : lveyuzu
-status : CSE student
+status : CE student
 focus  : systems, low-level, AI
 ```
 
 ```text
 interests/
-├── software/     → web, tooling
-├── low-level/    → memory, zig, rust
-├── architecture/ → OS, concurrency
-└── ai/           → agents, MCP, A2A
+├── software/  → web, tooling
+├── low-level/ → memory, zig, rust
+├── arch/      → OS, concurrency
+└── ai/        → agents, MCP, A2A
 ```
-
-<br clear="right"/>
 
 <details>
 <summary><b>rabbit holes</b></summary>
@@ -51,10 +46,31 @@ interests/
 
 <br>
 
-<a name="stack"></a>
-<img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=30&duration=2500&pause=100000&color=FFFFFF&background=00000000&vCenter=true&width=300&height=45&lines=stack" alt="stack"/>
+<a name="projects"></a>
+<div align="center">
+<img src="assets/h-projects.svg" width="300" alt="projects"/>
+</div>
 
-<img align="left" width="28%" hspace="12" vspace="6" src="https://i.pinimg.com/736x/9d/19/e2/9d19e26fb8b94b5fcbedf93d2a8cb9f6.jpg" alt="stack gif"/>
+<br>
+
+> **▸ [cryptix](https://github.com/lveyuzu/crypto-cli)**<br>
+> command-line toolkit for CTF crypto and encoding: 35 operations, chaining, plugins and automatic decoding. still a WIP.<br>
+> `python` · `cli` · `ctf`
+
+> **▸ [planetary twin](https://github.com/lveyuzu/a)**<br>
+> scores every land cell on Earth against regions of the Moon and Mars using public NASA / ESA / NOAA data, then lets you explore the closest analogs.<br>
+> `typescript` · `data` · `nasa space apps`
+
+<br>
+
+<a name="stack"></a>
+<div align="center">
+<img src="assets/h-stack.svg" width="300" alt="stack"/>
+<br><br>
+<img src="assets/stack.jpg" width="96" alt=""/>
+</div>
+
+<br>
 
 **languages**<br>
 `JavaScript` · `Python` · `C++` · `Java` · `SQL` · `Bash`
@@ -65,27 +81,37 @@ interests/
 **ai & interoperability**<br>
 `agents` · `MCP` · `A2A protocol` · `tool calling` · `orchestration` · `local LLMs` · `RAG`
 
-<br clear="left"/>
-
 <br>
 
 <a name="stats"></a>
+<div align="center">
+<img src="assets/h-stats.svg" width="300" alt="stats"/>
 
+<br><br>
 
+<img src="assets/stats.svg" width="410" alt="github stats"/>
+<img src="assets/langs.svg" width="410" alt="top languages"/>
 
+<img src="assets/activity.svg" width="99%" alt="contribution activity"/>
+
+<img src="https://raw.githubusercontent.com/lveyuzu/lveyuzu/output/snake.svg" width="99%" alt="contribution snake"/>
+
+<sub>cards redraw daily from live data · <a href=".github/workflows/cards.yml">workflow</a></sub>
+</div>
 
 <br>
 
 <a name="contact"></a>
-<img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=30&duration=2500&pause=100000&color=FFFFFF&background=00000000&vCenter=true&width=300&height=45&lines=contact" alt="contact"/>
-
 <div align="center">
-
-<img src="https://media.discordapp.net/attachments/1019343998302818414/1090856641479573574/IMG_4498.gif?ex=6ac9c06a&is=6ac86eea&hm=48a6544f303ab4e7178ba8a6bc35033bd68cc52f1cb26774c7b78dca628e3e28&=" width="180" alt="footer gif"/>
+<img src="assets/h-contact.svg" width="300" alt="contact"/>
 
 <br><br>
 
 [![email](https://img.shields.io/badge/email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a&color=2a2a2a)](mailto:ENKHTURNANDIN@gmail.com)
 [![discord](https://img.shields.io/badge/discord-LVEYUZU-0a0a0a?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0a&color=2a2a2a)](https://discord.com/users/LVEYUZU)
+
+<br><br>
+
+<img src="assets/footer.svg" width="60%" alt="end of file"/>
 
 </div>
