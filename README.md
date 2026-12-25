@@ -4,7 +4,7 @@
 
 <br>
 
-[ **about** ](#about) &nbsp;·&nbsp; [ **projects** ](#projects) &nbsp;·&nbsp; [ **stack** ](#stack) &nbsp;·&nbsp; [ **stats** ](#stats) &nbsp;·&nbsp; [ **contact** ](#contact)
+[ **about** ](#about) &nbsp;·&nbsp; [ **stack** ](#stack) &nbsp;·&nbsp; [ **stats** ](#stats) &nbsp;·&nbsp; [ **contact** ](#contact)
 
 </div>
 
@@ -49,19 +49,6 @@ interests/
 `networking` · `distributed systems` · `compilers` · `virtual machines` · `computer architecture`
 
 </details>
-
-<br>
-
-<a name="projects"></a>
-<img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=30&duration=2500&pause=100000&color=FFFFFF&background=00000000&vCenter=true&width=300&height=45&lines=projects" alt="projects"/>
-
-> **▸ [cryptix](https://github.com/lveyuzu/crypto-cli)**<br>
-> command-line toolkit for CTF crypto and encoding: 35 operations, chaining, plugins and automatic decoding. still a WIP.<br>
-> `python` · `cli` · `ctf`
-
-> **▸ [planetary twin](https://github.com/lveyuzu/a)**<br>
-> scores every land cell on Earth against regions of the Moon and Mars using public NASA / ESA / NOAA data, then lets you explore the closest analogs.<br>
-> `typescript` · `data` · `nasa space apps`
 
 <br>
 
