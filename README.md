@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="lveyuzu — computer engineering student"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2600&pause=1200&color=E8F4FF&background=00000000&center=true&vCenter=true&width=520&height=50&lines=%3E+booting+profile...;%3E+CE+student;%3E+currently+down+a+rabbit+hole;%3E+ready" width="80%" alt="typing intro"/>
 
 [**about**](#about) &nbsp;·&nbsp; [**projects**](#projects) &nbsp;·&nbsp; [**stack**](#stack) &nbsp;·&nbsp; [**stats**](#stats) &nbsp;·&nbsp; [**contact**](#contact)
