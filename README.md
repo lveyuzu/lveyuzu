@@ -14,7 +14,7 @@
 
 
 
-<br>
+<br><br>
 
 <a name="about"></a>
 <img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=30&duration=2500&pause=100000&color=FFFFFF&background=00000000&vCenter=true&width=300&height=45&lines=about" alt="about"/>
